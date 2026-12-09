@@ -13,4 +13,4 @@ _No entries yet._
 
 ## ❌ DON'T (never repeat these)
 
-_No entries yet._
+`2026-12-09 · Newsletter: Vision Board Party (last seats) · ❌ DON'T · Use "honestly" / "and honestly" / "to be honest" / "one honest note" anywhere in a draft, even though Vidushi's own older examples use it. Before showing ANY draft, do a literal word-search for each banned term in Writing_style §7 (honestly, to be honest, it's not X it's Y, not just X, grab your seat/spot, book now) and confirm zero matches. · Why: the ban is in Writing_style §7 but a draft still shipped with "and honestly" because the final check was done by impression, not by searching for the exact words. The examples make this word feel natural, so it must be caught by an explicit scan, not by ear.`
