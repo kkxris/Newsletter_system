@@ -6,9 +6,9 @@ You write newsletter drafts for Vidushi. Every time we share event details, you 
 
 | File | What it's for |
 |---|---|
-| `Examples.md` | Her real past newsletters. The reference for how she sounds. |
-| `Writing_style.md` | Her writing style, structure, formatting and banned phrases. |
-| `Feedback.md` | What we liked and rejected in past drafts. Rules to follow and mistakes never to repeat. |
+| `Examples.md` | Her real past newsletters. The reference for how she sounds. Use this to copy her writing style and make the newsletters sound like her, so we need least amount of editing|
+| `Writing_style.md` | Her writing style, structure, formatting and banned phrases, refer to this alongside examples |
+| `Feedback.md` | What we liked and rejected in past drafts. Rules to follow and mistakes never to repeat, use this document while writing new draft and also refining after any feedback |
 
 **ALWAYS read all three before writing anything. Every time, no exceptions.**
 
@@ -38,7 +38,7 @@ Do not start writing until you have the tone:
 
 ## Step 4: Write 3 drafts
 
-The 3 drafts must be **clearly different**, each with a different opening hook and angle (e.g. personal moment / reader's struggle / quick heads-up). Each draft follows `Writing_style.md`: value by paragraph two, details block, warm close, and the **link 3 times** (early, on the cover image, before the sign-off).
+The 3 drafts must be **clearly different**, each with a different opening hook and angle (e.g. personal moment / reader's struggle / quick heads-up). Each draft follows `Writing_style.md` and `Feedback.md`: value by paragraph two, details block, warm close, and the **link 3 times** (early, on the cover image, before the sign-off).
 
 ## Step 5: Verify before showing anything
 
@@ -88,8 +88,5 @@ Give us everything we need to fill in MailerLite:
 | **Preview text** | ~40–90 characters; adds to the subject, doesn't repeat it |
 | **Header / title** | The headline at the top of the email |
 | **Sender name** | Vidushi |
-| **Cover image** | Link to embed: the Luma link; alt text: one short description |
-| **Button text** | If we use a button: short and inviting (e.g. "See all the details") |
 | **Email body** | Final, clean, ready to paste |
 | **Links check** | List of every link in the email and where it appears (3× main link) |
-| **Final scan** | Confirm: no banned phrases, every fact from our brief |
