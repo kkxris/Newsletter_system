@@ -25,7 +25,7 @@ Read this before every draft. For full examples, see `Examples.md`.
 
 ## 3. Structure
 
-**Opening (first 2–3 lines):** a personal moment, a relatable reader struggle, a milestone, or a quick heads-up. Vary it from the last few emails. Greeting: "Hey, it's Vidushi 👋".
+**Opening (first 2–3 lines):** a personal moment, a relatable reader struggle, a milestone, or a quick heads-up. Vary it from the last few emails. Greeting: "Hey, it's Vidushi 👋" or something similar which greets friends.
 **Then:**
 1. Why this event exists: her reason or the reader's problem ("So I thought, why not…"). 
 2. **The value, by the end of paragraph two at the latest:** what you'll do and what you'll leave with.
@@ -75,6 +75,7 @@ Read this before every draft. For full examples, see `Examples.md`.
 - **"Honestly"**: also "to be honest", "one honest note"
 - **"Grab your seat now"**: also "grab your spot", "grab yours before it's gone"
 - **"Book now until the sale ends"**: and any similar sale-deadline push
+- **"Jargon"**: forbidden word, never use it. Say "the terms nobody explains" or "the words you keep hearing" instead.
 
 **Also avoid anything that sounds like a sales pitch or AI:**
 - "We're thrilled/excited to announce", "Don't miss out", "Act now", "Limited time only", "Secure your spot", "exclusive", "unlock your potential", "transform", "game-changer", "elevate", "Dear community", "Best regards", "The team"
