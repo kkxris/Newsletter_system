@@ -9,7 +9,7 @@ Format for each entry:
 
 ## ✅ DO (repeat these)
 
-_No entries yet._
+`2026-12-14 · Newsletter: AI Content Engine cohort (waitlist) · ✅ DO · The hook (the first line after the greeting) is the single most important part of the email. Before writing anything, re-read the opening lines of the examples in Examples.md and match that tone. Her hooks drop you straight into something concrete: a real moment ("Berlin ran today, and Tigst Assefa just won the marathon in 2:11:04" Ex 6; "On Sunday I voted for the very first time" Ex 7), a candid feeling ("Last day of work. Kinda. 😅" Ex 12; "And I need to vent a little" Ex 2), a surprising number, or the weather/day ("Did you catch that one glorious week of Berlin sun? ... CLASSIC 🌧️" Ex 20). Write the hook first, and only keep it if it could sit at the top of one of her real examples. · Why: Vidushi rejected "I'm about to ask you something a little strange: join a waitlist..." as cliché, no flow, nothing catchy. A meta throat-clear ("something strange", "quick heads-up" as the actual hook, "I wanted to share something") is not a hook; it announces that a hook is coming instead of being one. The examples never open that way.`
 
 ## ❌ DON'T (never repeat these)
 
@@ -18,3 +18,5 @@ _No entries yet._
 `2026-12-10 · Newsletter: SocialFlo cohort (waitlist) · ❌ DON'T · Use the word "jargon" ever, in any draft. · Why: Vidushi flagged it as a forbidden word. Add it to the literal banned-word scan above. Say "the terms nobody explains" or "the words you keep hearing" instead.`
 
 `2026-12-10 · Newsletter: SocialFlo cohort (waitlist) · ❌ DON'T · Deliver drafts that are grammatically in her style but have no personality, no real Vidushi feel, nothing she would actually post. A clean draft that "sounds AI" and lifts phrasing straight off the landing page or the style notes still fails. · Why: she said "none of these have any personality, no Vidushi feel, she would never post it." The body must be built from HER dictated words (Writing_style §1); Claude only cuts and shapes. When she has not dictated, ask her for the opening line or a voice note before writing a full body, instead of composing sentences for her and polishing them.`
+
+`2026-12-14 · Newsletter: AI Content Engine cohort (waitlist) · ❌ DON'T · Position the online cohort as "the same thing" as the in-person Berlin workshop (e.g. "same thing we taught in that sold-out room"). It is the bigger, deeper version: three weeks instead of three hours, with everything the room never had time for. Frame it as a step up, not a repeat. · Why: Vidushi rejected "Same thing we taught in that sold-out Berlin room" with "why are we downgrading ourselves?" Calling it the same undersells the cohort and the price. Say what it adds (more time, more depth, from anywhere), not what it copies.`
