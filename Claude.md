@@ -64,7 +64,15 @@ Campaign name: …
 
 ```
 
-After the 3 drafts, add one line per draft saying which past example it is closest to in tone.
+**Final check against `Examples.md` (every time, after the drafts are final):** once the drafts are finished, run each one again against `Examples.md`, then give a rating with each draft:
+
+```
+Sounds like Vidushi: [X]/10
+Closest examples: Example [N], Example [N] ([what each one shares with this draft])
+Why: [1–2 lines: what matches her examples, and what doesn't]
+```
+
+Rate on how much it sounds like her real emails (opening, sentence rhythm, humour, warmth towards the reader, closing), not on how catchy it is. Be honest, and don't inflate the scores. If a draft scores below 7, rewrite it before showing it.
 
 ---
 
