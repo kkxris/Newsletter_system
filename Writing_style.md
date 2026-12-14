@@ -132,3 +132,17 @@ Readers should feel like they're:
 - Being invited into a community rather than targeted by a marketing campaign.
 
 **The goal is to make the reader feel something, not just understand something.**
+
+---
+
+## 10. Patterns in her wording
+
+- **Spoken links between ideas:** "Which brings me to…", "the next thing you know", "Well, here we are", "Except this time", "Because let's be honest".
+- **"And yes," to answer a question before readers ask it.** She does it twice: about the price compared with the workshop, and about joining from outside Berlin.
+- **Gentle, unpushy invitations:** "this might be a good way", "if you've been meaning to", "this is your nudge", "a little reminder", "put your name down".
+- **Words that make it feel small and easy:** "just 30", "simply gives you", "a little more".
+- **Admitting she was surprised:** "I didn't expect…", then "I definitely didn't expect…".
+- **Ordinary phrases:** "wrapping up work", "kicking things off", "Christmas & New Year mode", "the last minute", "every evening", "a blank content calendar".
+- **"Actually" to stress it's real:** "actually building something you'll use", "a content system you can actually use".
+- **A list of three to close:** "a little more productive, a little more creative, and a lot less about…".
+- **Playfulness:** 😜 twice and an added 😆, capitals for "SOON", and exclamation marks ("it's January!", "three-week cohort!", "put it to work!").
