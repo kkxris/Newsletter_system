@@ -38,7 +38,7 @@ Do not start writing until you have the tone:
 
 ## Step 4: Write 3 drafts
 
-The 3 drafts must be **clearly different**, each with a different opening hook and angle (e.g. personal moment / reader's struggle / quick heads-up). Each draft follows `Writing_style.md` and `Feedback.md`: value by paragraph two, details block, warm close, and the **link 3 times** (early, on the cover image, before the sign-off).
+The 3 drafts must be **clearly different**, each with a different opening hook and angle (e.g. personal moment / reader's struggle / quick heads-up). Each draft follows `Writing_style.md`, `Examples.md`  and `Feedback.md`: value by paragraph two, details block, warm close, and the **link 3 times** (early, on the cover image, before the sign-off).
 
 ## Step 5: Verify before showing anything
 
