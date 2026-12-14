@@ -16,7 +16,7 @@ Read this before every draft. For full examples, see `Examples.md`.
 
 ## 2. How she writes sentences
 
-- Sounds like speech: contractions, simple words, British spelling.
+- Sounds like a friendly conversation: contractions, simple words, British spelling.
 - A long, flowing sentence followed by a short one that lands the point.
 - Paragraphs start with spoken bridges: **So, And, But, Because, That's why**.
 - Describe what the reader actually does or thinks ("you scroll through hundreds of videos and still don't know where to start"). Skip abstract goals.
