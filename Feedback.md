@@ -9,7 +9,7 @@ Format for each entry:
 
 ## ✅ DO (repeat these)
 
-_No entries yet._
+`2026-12-14 · Newsletter: AI Content Engine cohort (waitlist) · ✅ DO · The hook (the first line after the greeting) is the single most important part of the email. Before writing anything, re-read the opening lines of the examples in Examples.md and match that tone. Her hooks drop you straight into something concrete: a real moment ("Berlin ran today, and Tigst Assefa just won the marathon in 2:11:04" Ex 6; "On Sunday I voted for the very first time" Ex 7), a candid feeling ("Last day of work. Kinda. 😅" Ex 12; "And I need to vent a little" Ex 2), a surprising number, or the weather/day ("Did you catch that one glorious week of Berlin sun? ... CLASSIC 🌧️" Ex 20). Write the hook first, and only keep it if it could sit at the top of one of her real examples. · Why: Vidushi rejected "I'm about to ask you something a little strange: join a waitlist..." as cliché, no flow, nothing catchy. A meta throat-clear ("something strange", "quick heads-up" as the actual hook, "I wanted to share something") is not a hook; it announces that a hook is coming instead of being one. The examples never open that way.`
 
 ## ❌ DON'T (never repeat these)
 
