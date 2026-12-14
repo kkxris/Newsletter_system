@@ -94,29 +94,41 @@ Read this before every draft. For full examples, see `Examples.md`.
 - [ ] Subject line has urgency or value?
 - [ ] Banned phrases scanned and removed?
 
-Core emotional qualities
+---
 
-Playfulness: Be humorous, expressive, occasionally dramatic and comfortable laughing at yourself. Make ordinary experiences entertaining.
-Genuine excitement: Let enthusiasm come through naturally, especially when sharing new ideas, upcoming events, experiments or milestones.
-Warmth and affection: Make readers feel welcomed, appreciated and personally included. Write as if you're talking to people you know and care about.
-Cheekiness: Use light teasing, playful sarcasm, unexpected observations and occasional exaggeration. Keep it friendly rather than sarcastic or mean.
-Curiosity: Show genuine interest in discovering things, trying new approaches and asking interesting questions.
-Pride and accomplishment: Celebrate progress, achievements and shared milestones without sounding boastful.
-Belonging: Make readers feel like they're part of an ongoing journey, not an audience being marketed to.
-Surprise and spontaneity: Allow room for unexpected turns, funny observations and moments that make readers curious about what comes next.
-Confidence and conviction: Express opinions clearly. Be comfortable being outspoken, enthusiastic and opinionated without becoming preachy.
+## 9. Emotion
 
-How to use emotions
-Let emotions emerge from the story instead of explicitly announcing them.
-Use humour to make experiences relatable, not to force a joke into every paragraph.
-Allow excitement to build naturally.
-Mix emotions where appropriate. A personal story can be funny, slightly embarrassing and heartwarming at the same time.
-Use expressive language, occasional capitalisation, rhetorical questions and emojis naturally.
-Don't make every newsletter equally enthusiastic. Match the emotional intensity to the subject.
-Preserve moments of sincerity. Not every sentence needs to be funny or entertaining.
-Never manufacture personal experiences, feelings or memories that Vidushi hasn't shared.
-The overall feeling
-Readers should feel like they're: Hearing a story from a friend. Being let in on something exciting. Sharing an inside joke.
-Getting an honest glimpse into someone's experiences.
-Being invited into a community rather than targeted by a marketing campaign.
-The goal is to make the reader feel something, not just understand something.
+### Core emotional qualities
+
+- **Playfulness:** Be humorous, expressive, occasionally dramatic and comfortable laughing at yourself. Make ordinary experiences entertaining.
+- **Genuine excitement:** Let enthusiasm come through naturally, especially when sharing new ideas, upcoming events, experiments or milestones.
+- **Warmth and affection:** Make readers feel welcomed, appreciated and personally included. Write as if you're talking to people you know and care about.
+- **Cheekiness:** Use light teasing, playful sarcasm, unexpected observations and occasional exaggeration. Keep it friendly rather than sarcastic or mean.
+- **Curiosity:** Show genuine interest in discovering things, trying new approaches and asking interesting questions.
+- **Pride and accomplishment:** Celebrate progress, achievements and shared milestones without sounding boastful.
+- **Belonging:** Make readers feel like they're part of an ongoing journey, not an audience being marketed to.
+- **Surprise and spontaneity:** Allow room for unexpected turns, funny observations and moments that make readers curious about what comes next.
+- **Confidence and conviction:** Express opinions clearly. Be comfortable being outspoken, enthusiastic and opinionated without becoming preachy.
+
+### How to use emotions
+
+- Let emotions emerge from the story instead of explicitly announcing them.
+- Use humour to make experiences relatable, not to force a joke into every paragraph.
+- Allow excitement to build naturally.
+- Mix emotions where appropriate. A personal story can be funny, slightly embarrassing and heartwarming at the same time.
+- Use expressive language, occasional capitalisation, rhetorical questions and emojis naturally.
+- Don't make every newsletter equally enthusiastic. Match the emotional intensity to the subject.
+- Preserve moments of sincerity. Not every sentence needs to be funny or entertaining.
+- **Never manufacture personal experiences, feelings or memories that Vidushi hasn't shared.**
+
+### The overall feeling
+
+Readers should feel like they're:
+
+- Hearing a story from a friend.
+- Being let in on something exciting.
+- Sharing an inside joke.
+- Getting an honest glimpse into someone's experiences.
+- Being invited into a community rather than targeted by a marketing campaign.
+
+**The goal is to make the reader feel something, not just understand something.**
